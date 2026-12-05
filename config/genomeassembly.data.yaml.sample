@@ -7,4 +7,6 @@
   platform: pacbio_hifi
   reads:
     - ${PWD}/results/qc/reads/PACBIO_SMRT/bpa-avid-pacbio-hifi-668705-m84118_261120_032106_s3.fastq.gz
+    - ${PWD}/results/qc/reads/PACBIO_SMRT/bpa-avid-pacbio-hifi-668705-m84118_261112_034036_s4.fastq.gz
+    - ${PWD}/results/qc/reads/PACBIO_SMRT/bpa-avid-pacbio-hifi-668705-m84118_261112_055242_s1.fastq.gz
     - ${PWD}/results/qc/reads/PACBIO_SMRT/bpa-avid-pacbio-hifi-668705-m84118_261106_002357_s2.fastq.gz
