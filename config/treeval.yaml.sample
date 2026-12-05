@@ -11,8 +11,6 @@ assem_reads:
   read_type: hifi
   read_data:
     - ${PWD}/results/qc/reads/PACBIO_SMRT/bpa-avid-pacbio-hifi-668705-m84118_261120_032106_s3.fasta.gz
-    - ${PWD}/results/qc/reads/PACBIO_SMRT/bpa-avid-pacbio-hifi-668705-m84118_261112_034036_s4.fasta.gz
-    - ${PWD}/results/qc/reads/PACBIO_SMRT/bpa-avid-pacbio-hifi-668705-m84118_261112_055242_s1.fasta.gz
     - ${PWD}/results/qc/reads/PACBIO_SMRT/bpa-avid-pacbio-hifi-668705-m84118_261106_002357_s2.fasta.gz
   supplementary_data: path
 hic_data:
