@@ -30,32 +30,12 @@ read_files:
   data_type: PACBIO_SMRT
   name: bpa-avid-pacbio-hifi-668705-m84118_261120_032106_s3
   single_end:
-  - md5sum: 2ca9bf47f85f3c55afa511775000e3c3
-    url: https://data.bioplatforms.com/dataset/bpa-avid-pacbio-hifi-668705-m84118_261120_032106_s3/resource/f46404f63d6eee8fc2f01bcd5adf93e6/download/AVID_BRF_m84118_261120_032106_s3.hifi_reads.bc2062.amplifi_multiplexed.bam
   - md5sum: 30f7f0f7ffa27353408cd1ea78760558
     url: https://data.bioplatforms.com/dataset/bpa-avid-pacbio-hifi-668705-m84118_261120_032106_s3/resource/30f7f0f7ffa27353408cd1ea78760558/download/668705_AVID_BRF_m84118_261120_032106_s3.hifi_reads.bam
-- base_url: https://downloads-qcif.bioplatforms.com/bpa/avid_staging/pacbio-hifi/BPAOPS-2268/20261112_AVID_BRF_m84118_261112_034036_s4/
-  data_type: PACBIO_SMRT
-  name: bpa-avid-pacbio-hifi-668705-m84118_261112_034036_s4
-  single_end:
-  - md5sum: 379fb666d1b559d3bc2ede47c48c6ed2
-    url: https://data.bioplatforms.com/dataset/bpa-avid-pacbio-hifi-668705-m84118_261112_034036_s4/resource/379fb666d1b559d3bc2ede47c48c6ed2/download/668705_AVID_BRF_m84118_261112_034036_s4.hifi_reads.bam
-  - md5sum: a255a3090dd9e6451f7d2df278c7ccaf
-    url: https://data.bioplatforms.com/dataset/bpa-avid-pacbio-hifi-668705-m84118_261112_034036_s4/resource/0825c04e260b20da20a3cd74c2a16fe8/download/AVID_BRF_m84118_261112_034036_s4.hifi_reads.bc2062.amplifi_multiplexed.bam
-- base_url: https://downloads-qcif.bioplatforms.com/bpa/avid_staging/pacbio-hifi/BPAOPS-2269/20261112_AVID_BRF_m84118_261112_055242_s1/
-  data_type: PACBIO_SMRT
-  name: bpa-avid-pacbio-hifi-668705-m84118_261112_055242_s1
-  single_end:
-  - md5sum: 755aee9c8969c8c6697d623115320a09
-    url: https://data.bioplatforms.com/dataset/bpa-avid-pacbio-hifi-668705-m84118_261112_055242_s1/resource/755aee9c8969c8c6697d623115320a09/download/668705_AVID_BRF_m84118_261112_055242_s1.hifi_reads.bam
-  - md5sum: f0a01b027cf0ca9181c2f0fb121b8adf
-    url: https://data.bioplatforms.com/dataset/bpa-avid-pacbio-hifi-668705-m84118_261112_055242_s1/resource/cf13a20ed8b07d32d588cab82d04b479/download/AVID_BRF_m84118_261112_055242_s1.hifi_reads.bc2062.amplifi_multiplexed.bam
 - base_url: https://downloads-qcif.bioplatforms.com/bpa/avid_staging/pacbio-hifi/BPAOPS-2267/20261106_AVID_BRF_m84118_261106_002357_s2/
   data_type: PACBIO_SMRT
   name: bpa-avid-pacbio-hifi-668705-m84118_261106_002357_s2
   single_end:
-  - md5sum: 4b882dd5034910e8ad1bcee7ff4bad6e
-    url: https://data.bioplatforms.com/dataset/bpa-avid-pacbio-hifi-668705-m84118_261106_002357_s2/resource/86e4f8b0ac679ffa9ccef57263e2db7b/download/AVID_BRF_m84118_261106_002357_s2.hifi_reads.bc2062.amplifi_multiplexed.bam
   - md5sum: 6a8df052aee437786fd2becb27ba7aa9
     url: https://data.bioplatforms.com/dataset/bpa-avid-pacbio-hifi-668705-m84118_261106_002357_s2/resource/6a8df052aee437786fd2becb27ba7aa9/download/668705_AVID_BRF_m84118_261106_002357_s2.hifi_reads.bam
 - base_url: https://downloads-qcif.bioplatforms.com/bpa/avid_staging/illumina-shortread/BPAOPS-2250/20261102_AVID_BRF_665229_22L3MTLT1/
