@@ -26,6 +26,28 @@
       ]
     },
     {
+      "name": "bpa-avid-pacbio-hifi-668705-m84118_261112_034036_s4",
+      "data_type": "PACBIO_SMRT",
+      "base_url": "https://downloads-qcif.bioplatforms.com/bpa/avid_staging/pacbio-hifi/BPAOPS-2268/20261112_AVID_BRF_m84118_261112_034036_s4/",
+      "single_end": [
+        {
+          "url": "https://data.bioplatforms.com/dataset/bpa-avid-pacbio-hifi-668705-m84118_261112_034036_s4/resource/379fb666d1b559d3bc2ede47c48c6ed2/download/668705_AVID_BRF_m84118_261112_034036_s4.hifi_reads.bam",
+          "md5sum": "379fb666d1b559d3bc2ede47c48c6ed2"
+        }
+      ]
+    },
+    {
+      "name": "bpa-avid-pacbio-hifi-668705-m84118_261112_055242_s1",
+      "data_type": "PACBIO_SMRT",
+      "base_url": "https://downloads-qcif.bioplatforms.com/bpa/avid_staging/pacbio-hifi/BPAOPS-2269/20261112_AVID_BRF_m84118_261112_055242_s1/",
+      "single_end": [
+        {
+          "url": "https://data.bioplatforms.com/dataset/bpa-avid-pacbio-hifi-668705-m84118_261112_055242_s1/resource/755aee9c8969c8c6697d623115320a09/download/668705_AVID_BRF_m84118_261112_055242_s1.hifi_reads.bam",
+          "md5sum": "755aee9c8969c8c6697d623115320a09"
+        }
+      ]
+    },
+    {
       "name": "bpa-avid-pacbio-hifi-668705-m84118_261106_002357_s2",
       "data_type": "PACBIO_SMRT",
       "base_url": "https://downloads-qcif.bioplatforms.com/bpa/avid_staging/pacbio-hifi/BPAOPS-2267/20261106_AVID_BRF_m84118_261106_002357_s2/",
